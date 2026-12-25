@@ -1,0 +1,39 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local private configuration & library scan reports
+local_config.json
+library_index_summary.json
+.env
+
+# Private / machine-specific playlist specs (keep example template tracked)
+specs/playlist_*.json
+specs/resolved_*.json
+
+# Downloaded & generated audio assets (copyrighted media & large binaries)
+downloads_yt/
+output/
+research_cache/
+music_library/
+*.mp3
+*.flac
+*.wav
+*.m4a
+*.opus
+*.webm
+*.ogg
+*.wma
+*.aac
+*.m3u8
+*.part
+*.webp
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.bak

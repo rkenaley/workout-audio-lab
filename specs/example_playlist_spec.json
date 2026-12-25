@@ -1,0 +1,57 @@
+{
+  "id": "example-workout-arc",
+  "name": "Example 4-Phase Workout Arc",
+  "description": "Template playlist specification showing the 4-phase Ascent -> Crucible -> Final Push -> Victory Lap architecture (<= 60 min total).",
+  "tracks": [
+    {
+      "track_number": 1,
+      "phase": "Ascent",
+      "artist": "Example Speech Opener",
+      "title": "Pre-Session Ignition",
+      "is_speech": true,
+      "source_path": "./music_library/01_speech_opener.mp3"
+    },
+    {
+      "track_number": 2,
+      "phase": "Ascent",
+      "artist": "Artist A",
+      "title": "Warmup Track",
+      "source_path": "./music_library/02_warmup.flac"
+    },
+    {
+      "track_number": 3,
+      "phase": "Ascent",
+      "artist": "Artist B",
+      "title": "CNS Ignition",
+      "source_path": "./music_library/03_ignition.mp3"
+    },
+    {
+      "track_number": 4,
+      "phase": "Crucible",
+      "artist": "Artist C",
+      "title": "Heavy Working Set I",
+      "source_path": "./music_library/04_crucible_1.flac"
+    },
+    {
+      "track_number": 5,
+      "phase": "Crucible",
+      "artist": "Artist D",
+      "title": "Heavy Working Set II",
+      "source_path": "./music_library/05_crucible_2.mp3"
+    },
+    {
+      "track_number": 6,
+      "phase": "Final Push",
+      "artist": "Artist E",
+      "title": "High-RPM Metabolic Finisher",
+      "source_path": "./music_library/06_finisher.flac"
+    },
+    {
+      "track_number": 7,
+      "phase": "Victory Lap",
+      "artist": "Artist F",
+      "title": "Anthemic Cooldown Closer",
+      "source_path": "./music_library/07_closer.flac"
+    }
+  ]
+}

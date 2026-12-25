@@ -1,0 +1,6 @@
+{
+  "music_library_dir": "/path/to/your/local/music/library",
+  "playlists_json": "./examples/sample_playlists.json",
+  "downloads_dir": "./downloads_yt",
+  "output_dir": "./output"
+}
